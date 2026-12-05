@@ -1,0 +1,50 @@
+openapi: 3.1.0
+info:
+  title: FindMyProperties.xyz Internal & Public API
+  version: 1.0.0
+  description: Modular Monolith API endpoints supporting Blade/Alpine interactivity, CRM, Agent Network, and Native Ads.
+servers:
+  - url: https://findmyproperties.xyz/api/v1
+paths:
+  /personas/switch:
+    post:
+      summary: Switch active business persona (buyer, seller, agent)
+      responses:
+        "200":
+          description: Persona switched
+  /properties:
+    get:
+      summary: Search and filter published properties
+      responses:
+        "200":
+          description: Paginated property list
+  /properties/{id}/enquiries:
+    post:
+      summary: Submit property enquiry and generate Seller CRM lead
+      responses:
+        "201":
+          description: Lead created
+  /crm/leads:
+    get:
+      summary: List tenant-scoped leads with filters and pagination
+      responses:
+        "200":
+          description: Tenant-scoped leads
+  /crm/calls:
+    get:
+      summary: List call tasks by bucket (today, pending, tomorrow, overdue, completed)
+      responses:
+        "200":
+          description: Call tasks
+  /agent/matches:
+    get:
+      summary: Match buyer requirements against authorized property inventory
+      responses:
+        "200":
+          description: Ranked property matches
+  /ads/events:
+    post:
+      summary: Record fraud-checked native ad impression or click
+      responses:
+        "202":
+          description: Event accepted

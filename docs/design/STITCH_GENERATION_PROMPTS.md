@@ -1,0 +1,30 @@
+# FindMyProperties.xyz — Google Stitch Generation Prompts
+
+All prompts strictly enforce the FindMyProperties.xyz design system:
+- **Theme:** Light-mode architectural modernism (`#F8F9FC` canvas, `#FFFFFF` elevated cards, `#191C1E` text)
+- **Brand Triad:** Primary Emerald `#00A859`, Secondary Amber `#F2A900`, Highlight Red `#E01E26`
+- **Typography:** `Plus Jakarta Sans` headings & tabular numerals, `Inter` body & labels
+- **Grid:** 1440px max-width, 12-col desktop / 8-col tablet / 4-col mobile
+
+---
+
+## 1. Property Detail Page
+> Design a responsive real estate Property Detail Page for **FindMyProperties.xyz** in light mode (`#F8F9FC` background, `#FFFFFF` cards, `#00A859` emerald primary, `#F2A900` amber featured accents, `#E01E26` red urgent/save accents, `Plus Jakarta Sans` + `Inter`). Top sticky header with logo, navigation, and Buyer/Seller/Agent switcher. Below: breadcrumb (`Home > Dhaka > Gulshan 2 > Property`), asymmetric 5-photo architectural gallery with "View All Photos" & "Floor Plan" pills. Main 2-column layout (8 cols left, 4 cols right): Left has title, Verified Owner emerald badge, tabular price (`৳4.25 Crore`), key specs strip (Beds, Baths, Sqft, Facing, Parking), description, amenities grid, interactive map location, and "Similar Verified Properties" + clearly labelled "Sponsored" native ad cards. Right sticky card has Seller/Developer profile card, "Contact Seller / Request Callback" enquiry form (Name, Phone, Email, Message, Preferred Contact, Consent checkbox), and Save/Share/Report actions.
+
+## 2. Multi-Persona Auth & Onboarding Modal / Page
+> Design a clean, modern Registration & Login screen for **FindMyProperties.xyz** (`#F8F9FC` background, `#FFFFFF` elevated card, `#00A859` emerald CTAs, `Plus Jakarta Sans` + `Inter`). Left architectural brand panel with FindMyProperties.xyz logo, "100% Verified Bangladesh Real Estate & CRM Ecosystem" trust highlights. Right panel with Login / Register tabs, Phone/Email + Password inputs, and a 3-card interactive **Starting Persona Selector** (`Buyer` - Find Properties, `Seller / Developer` - Publish & Manage CRM, `Agent / Broker` - Match Clients & Earn Commissions) with clear note that additional personas can be activated anytime from one account.
+
+## 3. Seller Organization & CRM Dashboard
+> Design a Multi-Tenant Seller CRM Dashboard for **FindMyProperties.xyz** (`#F8F9FC` canvas, `#FFFFFF` cards with `1px` crisp borders, `#00A859` emerald, `#F2A900` amber, `#E01E26` red overdue alerts, `Plus Jakarta Sans` tabular numerals + `Inter`). Left collapsible sidebar (`Overview`, `Listings`, `Leads Pipeline`, `Call Console`, `Follow-ups & Visits`, `Employees & Roles`, `Native Ads`, `Reports`). Top bar with Organization switcher, `Active: Seller` persona pill, notification bell, and `+ Post Property` CTA. Main area: 6 KPI stat cards (Total Properties, New Leads, Today's Calls, Overdue Follow-ups in red, Converted Leads, Conversion Rate), interactive "Today's Calls & Pending Follow-ups" priority list, and a searchable/filterable Recent Leads table with status badges and assigned employee avatars.
+
+## 4. Seller Lead Pipeline (Table & Kanban) + Call Console
+> Design a Seller Lead Management & Call Console screen for **FindMyProperties.xyz** (`#F8F9FC` canvas, `#FFFFFF` cards, `#00A859` emerald, `Plus Jakarta Sans` + `Inter`). Top filter bar with Search, Property filter, Assigned Employee filter, Source filter, and `Table | Kanban` view toggle. Sub-tabs for Call Management: `All Leads`, `Today's Calls`, `Pending Calls`, `Tomorrow's Calls`, `Overdue Calls` (with `#E01E26` count badge), `Completed`. Kanban columns (`New`, `Contacted`, `Visit Scheduled`, `Negotiation`, `Converted`, `Lost`) with lead cards showing buyer name, property title, priority pill, next follow-up timestamp, and quick "Log Call" button. Include a slide-over Lead Detail Drawer showing immutable activity timeline, call outcome logger, and reassignment dropdown.
+
+## 5. Agent & Broker CRM + Buyer Matching & Commission Ledger
+> Design an Agent & Broker Workspace for **FindMyProperties.xyz** (`#F8F9FC` canvas, `#FFFFFF` cards, `#00A859` emerald, `#F2A900` amber commission accents). Top KPI strip: Active Clients, Matched Properties, Active Seller Agreements, Pending Commission (`৳`), Approved & Paid Commission (`৳`). Two-panel layout: Left "Buyer Requirements & Smart Matches" showing buyer criteria (e.g., 3 Bed, Uttara, ৳80L–1Cr) paired with ranked property match cards displaying match percentage score (`94% Match`) and matching factors. Right "Commission & Deal Ledger" table showing Deal ID, Property, Seller Organization, Agreed Rate (`1%`), Commission Amount (`৳100,000`), Status (`Pending`, `Approved`, `Paid`), and Audit History link.
+
+## 6. Internal Native Advertising Console
+> Design a Self-Serve Internal Native Advertising Dashboard for **FindMyProperties.xyz** (`#F8F9FC` canvas, `#FFFFFF` cards, `#00A859` emerald, `#F2A900` amber "Sponsored/Featured" badges). Campaign creation wizard & active campaigns table: Campaign Name, Ad Type (`Featured Property`, `Sponsored Listing`, `Promoted Seller`, `Featured Location`), Placement (`Hero`, `Search Feed`, `Detail Sidebar`), Targeting (Division/District/Area, Category, Intent, Price Range), Schedule, Budget, Impressions, Clicks, CTR, Enquiries Attributed, and Approval Status. Zero third-party ad network clutter.
+
+## 7. Platform Admin & Moderation Panel
+> Design a Platform Administration & Moderation Console for **FindMyProperties.xyz** (`#F8F9FC` canvas, `#FFFFFF` cards, `#00A859` emerald, `#E01E26` red moderation alerts). Left admin sidebar (`Dashboard`, `Listing Moderation`, `Seller & Agent Verification`, `Organizations`, `Users & Personas`, `Categories & Locations`, `Native Ad Approvals`, `Commission Oversight`, `Reports & Complaints`, `SEO & Landing Pages`, `Audit & Security Logs`). Main view: Moderation queue table with property thumbnail, seller/org name, verification documents status, duplicate-detection score, and Approve / Reject / Request Info actions, plus an immutable Audit Log drawer.

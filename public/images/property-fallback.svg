@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#ECEEF0"/>
+  <rect x="290" y="120" width="220" height="240" rx="16" fill="#FFFFFF" stroke="#BCCABC" stroke-width="2"/>
+  <path d="M400 165L335 215V315H465V215L400 165Z" fill="#E6F7EE" stroke="#00A859" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="380" y="255" width="40" height="60" rx="4" fill="#00A859"/>
+  <circle cx="450" cy="185" r="14" fill="#FEB316"/>
+  <text x="400" y="395" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#3D4A3F">FindMyProperties.xyz</text>
+</svg>
