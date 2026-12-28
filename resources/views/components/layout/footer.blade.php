@@ -1,5 +1,6 @@
 @props([
     'variant' => 'home',
+    'noMargin' => false,
 ])
 
 @php
@@ -92,7 +93,7 @@
     </div>
 </footer>
 @else
-<footer class="w-full bg-surface-container-low mt-space-xl pt-8 md:pt-space-xl pb-8 md:pb-space-xl">
+<footer class="w-full bg-surface-container-low {{ $noMargin ? 'mt-0' : 'mt-space-xl' }} pt-8 md:pt-space-xl pb-8 md:pb-space-xl">
     <div class="w-full px-gutter-mobile md:px-gutter max-w-[1440px] mx-auto">
         <div class="bg-surface-container-lowest rounded-xl p-4 sm:p-space-lg mb-8 md:mb-space-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
             <div class="flex items-start sm:items-center gap-space-md">
