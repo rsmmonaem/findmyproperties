@@ -52,8 +52,8 @@
                                 <span class="text-outline text-xs">•</span>
                                 <span class="font-label-sm text-label-sm text-highlight-red font-semibold">Zero Third-Party Ad Network</span>
                             </div>
-                            <h1 data-motion-hero class="font-headline-xl text-headline-xl text-on-surface tracking-tight leading-tight lg:leading-[1.12]">
-                                বাংলাদেশের সবচেয়ে বিশ্বস্ত <span class="text-primary italic font-serif font-normal">প্রপার্টি মার্কেটপ্লেস</span> ও ডাইরেক্ট ওনার পোর্টাল
+                            <h1 data-motion-hero class="font-headline-xl text-[30px] leading-[1.3] sm:text-[38px] lg:text-[44px] lg:leading-[1.22] font-bold text-on-surface tracking-tight">
+                                বাংলাদেশের সবচেয়ে বিশ্বস্ত <span class="text-primary font-bold underline decoration-secondary-container/80 decoration-4 underline-offset-8">প্রপার্টি মার্কেটপ্লেস</span> ও ডাইরেক্ট ওনার পোর্টাল
                             </h1>
                             <p data-motion-hero class="font-body-lg text-body-lg text-on-surface-variant mt-space-md max-w-2xl leading-relaxed">
                                 ভেরিফায়েড ফ্ল্যাট, প্লট ও কমার্শিয়াল স্পেস কিনুন, ভাড়া নিন অথবা সরাসরি বিক্রি করুন কোনো থার্ড-পার্টি গুগল অ্যাডস বা অপ্রয়োজনীয় ব্রোকার ঝামেলা ছাড়াই।

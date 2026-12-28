@@ -71,25 +71,11 @@
         ],
     ];
 
-    $navLinks = $variant === 'explorer'
-        ? [
-            ['key' => 'buy', 'label' => 'Buy', 'url' => $buyUrl, 'mega' => 'sale'],
-            ['key' => 'for-sale', 'label' => 'For Sale', 'url' => $buyUrl, 'mega' => 'sale'],
-            ['key' => 'rent', 'label' => 'For Rent', 'url' => $rentUrl, 'mega' => 'rent'],
-            ['key' => 'commercial', 'label' => 'Commercial', 'url' => $commercialUrl, 'mega' => null],
-            ['key' => 'new-projects', 'label' => 'New Projects', 'url' => $newProjectsUrl, 'mega' => null],
-            ['key' => 'agents', 'label' => 'Agents & Brokers', 'url' => $agentsUrl, 'mega' => null],
-            ['key' => 'ads', 'label' => 'Native Ads & Boost', 'url' => $adsUrl, 'mega' => null],
-        ]
-        : [
-            ['key' => 'buy', 'label' => 'Buy', 'url' => $buyUrl, 'mega' => 'sale'],
-            ['key' => 'for-sale', 'label' => 'For Sale', 'url' => $buyUrl, 'mega' => 'sale'],
-            ['key' => 'rent', 'label' => 'For Rent', 'url' => $rentUrl, 'mega' => 'rent'],
-            ['key' => 'new-projects', 'label' => 'New Projects', 'url' => $newProjectsUrl, 'mega' => null],
-            ['key' => 'commercial', 'label' => 'Commercial', 'url' => $commercialUrl, 'mega' => null],
-            ['key' => 'agents', 'label' => 'Agents & Brokers', 'url' => $agentsUrl, 'mega' => null],
-            ['key' => 'ads', 'label' => 'Native Ads & Boost', 'url' => $adsUrl, 'mega' => null],
-        ];
+    $navLinks = [
+        ['key' => 'buy', 'label' => 'Buy', 'url' => $buyUrl, 'mega' => 'sale'],
+        ['key' => 'for-sale', 'label' => 'For Sale', 'url' => $buyUrl, 'mega' => 'sale'],
+        ['key' => 'rent', 'label' => 'For Rent', 'url' => $rentUrl, 'mega' => 'rent'],
+    ];
 @endphp
 
 <header
@@ -113,7 +99,7 @@
                      class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl object-cover {{ $variant === 'explorer' ? 'shadow-[0_4px_12px_rgba(0,168,89,0.2)]' : 'shadow-sm' }} shrink-0"
                      src="/images/logo.jpg">
                 <div class="flex flex-col">
-                    <span class="font-headline-sm text-[15px] sm:text-headline-sm text-on-surface tracking-tight leading-none font-bold whitespace-nowrap">findmyproperties<span class="text-primary-container">.xyz</span></span>
+                    <span class="font-headline-sm text-[15px] sm:text-headline-sm text-on-surface tracking-tight leading-none font-bold whitespace-nowrap">FindMyProperties<span class="text-primary-container">.xyz</span></span>
                     <span class="hidden sm:block font-label-sm text-[10px] {{ $variant === 'explorer' ? 'text-on-surface-variant' : 'text-outline' }} tracking-wider uppercase mt-0.5 whitespace-nowrap">
                         {{ $variant === 'explorer' ? 'Verified BD Portal' : 'Verified BD Property Portal' }}
                     </span>

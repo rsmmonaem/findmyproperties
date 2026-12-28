@@ -1,29 +1,19 @@
-<!DOCTYPE html>
-<html class="scroll-smooth" lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>Sign In — findmyproperties.xyz</title>
+@extends('layouts.app')
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+@section('title', 'Sign In — findmyproperties.xyz')
+@section('meta_description', 'Sign in to your FindMyProperties.xyz account across Buyer, Seller CRM, and Agent Network workspaces.')
 
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
-</head>
-<body class="min-h-screen bg-[#F8F9FC] font-sans text-[#191C1E] antialiased flex flex-col justify-center py-10 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-5xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+@section('content')
+<x-layout.header variant="home" active-nav="" />
+
+<main class="w-full pt-24 pb-12 px-4 sm:px-6 lg:px-8 min-h-[calc(100vh-5rem)] flex items-center bg-surface">
+    <div class="max-w-5xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center py-6">
         {{-- Brand & Trust Column --}}
         <div class="lg:col-span-6 space-y-6" data-motion-hero>
-            <a href="{{ url('/') }}" class="inline-flex items-center gap-3">
-                <img src="/images/logo.jpg" alt="findmyproperties.xyz" class="w-11 h-11 rounded-xl object-cover ring-1 ring-slate-200 shadow-sm">
-                <div>
-                    <span class="font-display text-xl font-bold tracking-tight text-[#191C1E]">findmyproperties<span class="text-[#00A859]">.xyz</span></span>
-                    <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Bangladesh Property & CRM Cloud</p>
-                </div>
-            </a>
+            <div class="inline-flex items-center gap-2 bg-white shadow-2xs border border-slate-200/80 px-3.5 py-1.5 rounded-full">
+                <span class="w-2 h-2 rounded-full bg-[#00A859] animate-pulse"></span>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#006D38]">Bangladesh Property &amp; CRM Cloud</span>
+            </div>
 
             <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#191C1E] leading-tight">
                 One account across <span class="text-[#00A859]">Buyer</span>, <span class="text-[#7F5700]">Seller CRM</span>, and <span class="text-[#E01E26]">Agent Network</span>.
@@ -47,7 +37,7 @@
                 <div class="rounded-xl border border-slate-200/90 bg-white p-3.5 shadow-2xs">
                     <span class="material-symbols-outlined text-[#E01E26] text-[20px]">receipt_long</span>
                     <p class="mt-1.5 text-xs font-semibold text-[#191C1E]">Append-Only Ledger</p>
-                    <p class="text-[11px] text-slate-500">Auditable deals & payouts</p>
+                    <p class="text-[11px] text-slate-500">Auditable deals &amp; payouts</p>
                 </div>
             </div>
         </div>
@@ -134,7 +124,7 @@
                             </button>
                             <button type="button" @click="loginVal='buyer@findmyproperties.xyz'; passVal='password'" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-rose-50 hover:border-rose-200 text-left text-[11px] transition-colors">
                                 <span class="font-semibold text-[#191C1E] block">Verified Buyer</span>
-                                <span class="text-slate-500">Saved & Reqs</span>
+                                <span class="text-slate-500">Saved &amp; Reqs</span>
                             </button>
                         </div>
                     </div>
@@ -142,5 +132,7 @@
             </div>
         </div>
     </div>
-</body>
-</html>
+</main>
+
+<x-layout.footer variant="home" />
+@endsection

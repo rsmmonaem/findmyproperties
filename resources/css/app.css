@@ -5,18 +5,18 @@
 @source '../views/**/*.blade.php';
 
 @theme {
-    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
-    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
-    --font-headline-xl: 'Plus Jakarta Sans', sans-serif;
-    --font-headline-lg: 'Plus Jakarta Sans', sans-serif;
-    --font-headline-md: 'Plus Jakarta Sans', sans-serif;
-    --font-headline-sm: 'Plus Jakarta Sans', sans-serif;
+    --font-sans: 'Inter', 'Hind Siliguri', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Plus Jakarta Sans', 'Hind Siliguri', ui-sans-serif, system-ui, sans-serif;
+    --font-headline-xl: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+    --font-headline-lg: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+    --font-headline-md: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+    --font-headline-sm: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
     --font-numeral-lg: 'Plus Jakarta Sans', sans-serif;
-    --font-body-lg: 'Inter', sans-serif;
-    --font-body-md: 'Inter', sans-serif;
-    --font-body-sm: 'Inter', sans-serif;
-    --font-label-md: 'Inter', sans-serif;
-    --font-label-sm: 'Inter', sans-serif;
+    --font-body-lg: 'Inter', 'Hind Siliguri', sans-serif;
+    --font-body-md: 'Inter', 'Hind Siliguri', sans-serif;
+    --font-body-sm: 'Inter', 'Hind Siliguri', sans-serif;
+    --font-label-md: 'Inter', 'Hind Siliguri', sans-serif;
+    --font-label-sm: 'Inter', 'Hind Siliguri', sans-serif;
 
     /* FindMyProperties Exact Color Tokens */
     --color-surface: #f8f9fc;
