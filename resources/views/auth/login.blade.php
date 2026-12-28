@@ -4,7 +4,7 @@
 @section('meta_description', 'Sign in to your FindMyProperties.xyz account across Buyer, Seller CRM, and Agent Network workspaces.')
 
 @section('content')
-<x-layout.header variant="home" active-nav="" />
+<x-layout.header variant="explorer" active-nav="" />
 
 <main
     x-data="{
@@ -238,5 +238,5 @@
     </div>
 </main>
 
-<x-layout.footer variant="home" :no-margin="true" />
+<x-layout.footer variant="explorer" />
 @endsection

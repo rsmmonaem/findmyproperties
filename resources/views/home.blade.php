@@ -31,7 +31,7 @@
     $heroWaPhone = preg_replace('/[^0-9]/', '', (string) ($heroProperty?->organization?->phone ?? '8801700000000'));
 @endphp
 
-<x-layout.header variant="home" active-nav="buy" :saved-count="$userSavedCount" />
+<x-layout.header variant="explorer" active-nav="buy" :saved-count="$userSavedCount" />
 
 <main class="w-full pt-20 bg-surface">
     <div class="flex flex-col w-full">
@@ -502,7 +502,7 @@
     </div>
 </main>
 
-<x-layout.footer variant="home" />
+<x-layout.footer variant="explorer" />
 @endsection
 
 @push('scripts')
