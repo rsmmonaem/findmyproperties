@@ -6,44 +6,48 @@
 @section('content')
 <x-layout.header variant="home" active-nav="" />
 
-<main class="w-full pt-24 pb-12 px-4 sm:px-6 lg:px-8 min-h-[calc(100vh-5rem)] flex items-center bg-surface">
-    <div class="max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center py-6">
-        {{-- Left Brand & Trust Column (Matching Login Page) --}}
+<main class="relative w-full pt-24 pb-12 px-4 sm:px-6 lg:px-8 min-h-[calc(100vh-5rem)] flex items-center bg-surface overflow-hidden fmp-grid-bg">
+    {{-- Animated Ambient Orbs --}}
+    <div class="pointer-events-none absolute -top-28 -left-24 w-[460px] h-[460px] rounded-full bg-gradient-to-br from-[#00A859]/20 to-[#FEB316]/20 blur-3xl animate-fmp-orb"></div>
+    <div class="pointer-events-none absolute -bottom-28 -right-24 w-[420px] h-[420px] rounded-full bg-gradient-to-tr from-[#006D38]/15 to-[#E01E26]/10 blur-3xl animate-fmp-orb-reverse"></div>
+
+    <div class="relative z-10 max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center py-6">
+        {{-- Left Brand & Business Story Card --}}
         <div class="lg:col-span-5" data-motion-hero>
-            <div class="rounded-2xl border border-slate-200/90 bg-white p-6 sm:p-8 shadow-[0_8px_30px_rgba(25,28,30,0.06)] space-y-6">
-                <div class="inline-flex items-center gap-2 bg-emerald-50/70 border border-emerald-200/80 px-3.5 py-1.5 rounded-full">
+            <div class="rounded-2xl border border-slate-200/90 bg-white/95 backdrop-blur-md p-6 sm:p-8 shadow-[0_12px_36px_rgba(25,28,30,0.07)] space-y-5">
+                <div class="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200/80 px-3.5 py-1.5 rounded-full">
                     <span class="w-2 h-2 rounded-full bg-[#00A859] animate-pulse"></span>
                     <span class="text-[11px] font-bold uppercase tracking-wider text-[#006D38]">Bangladesh Property &amp; CRM Cloud</span>
                 </div>
 
-                <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#191C1E] leading-tight">
-                    Start as <span class="text-[#00A859]">Buyer</span>, <span class="text-[#7F5700]">Seller CRM</span>, or <span class="text-[#E01E26]">Agent Network</span>.
+                <h1 class="font-display text-2xl sm:text-[30px] font-bold tracking-tight text-[#191C1E] leading-[1.3]">
+                    শুরু করুন <span class="text-[#00A859]">ক্রেতা</span>, <span class="text-[#7F5700]">সেলার CRM</span> অথবা <span class="text-[#E01E26]">এজেন্ট</span> হিসেবে
                 </h1>
 
-                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                    Register once and unlock Bangladesh's verified real estate marketplace, multi-tenant Seller CRM with call management, and broker commission ledger.
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    একবার রেজিস্ট্রেশন করলেই পাচ্ছেন বাংলাদেশের সবচেয়ে বিশ্বস্ত রিয়েল এস্টেট মার্কেটপ্লেস, পূর্ণাঙ্গ সেলার CRM এবং এজেন্ট কমিশন নেটওয়ার্ক—সবকিছু এক অ্যাকাউন্টেই।
                 </p>
 
-                <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3 pt-1">
+                <div class="space-y-2.5 pt-1">
                     <div class="rounded-xl border border-slate-200/80 bg-[#F8F9FC] p-3.5 flex items-start gap-3">
-                        <span class="material-symbols-outlined text-[#00A859] text-[22px] shrink-0">verified_user</span>
+                        <span class="material-symbols-outlined text-[#00A859] text-[22px] shrink-0 mt-0.5">swap_horiz</span>
                         <div>
-                            <p class="text-xs font-bold text-[#191C1E]">Multi-Persona Flexibility</p>
-                            <p class="text-[11px] text-slate-500">Switch between Buyer, Seller &amp; Agent anytime without losing data.</p>
+                            <p class="text-xs font-bold text-[#191C1E]">যেকোনো সময় প্রোফাইল সুইচ করুন</p>
+                            <p class="text-[11.5px] text-slate-500 mt-0.5">ক্রেতা হিসেবে শুরু করেও পরে সেলার বা এজেন্ট মোড চালু করতে পারবেন—আগের কোনো ডেটা হারাবে না।</p>
                         </div>
                     </div>
                     <div class="rounded-xl border border-slate-200/80 bg-[#F8F9FC] p-3.5 flex items-start gap-3">
-                        <span class="material-symbols-outlined text-[#F2A900] text-[22px] shrink-0">hub</span>
+                        <span class="material-symbols-outlined text-[#F2A900] text-[22px] shrink-0 mt-0.5">hub</span>
                         <div>
-                            <p class="text-xs font-bold text-[#191C1E]">Automated Enquiry → CRM Lead</p>
-                            <p class="text-[11px] text-slate-500">Every property enquiry turns into a trackable CRM lead &amp; call task.</p>
+                            <p class="text-xs font-bold text-[#191C1E]">অটোমেটিক ইনকোয়ারি → CRM লিড</p>
+                            <p class="text-[11.5px] text-slate-500 mt-0.5">প্রপার্টিতে আসা প্রতিটি কল ও মেসেজ অটোমেটিক আপনার CRM ও কল কনসোলে সেভ হবে।</p>
                         </div>
                     </div>
                     <div class="rounded-xl border border-slate-200/80 bg-[#F8F9FC] p-3.5 flex items-start gap-3">
-                        <span class="material-symbols-outlined text-[#E01E26] text-[22px] shrink-0">shield</span>
+                        <span class="material-symbols-outlined text-[#E01E26] text-[22px] shrink-0 mt-0.5">shield</span>
                         <div>
-                            <p class="text-xs font-bold text-[#191C1E]">Zero Third-Party Ad Clutter</p>
-                            <p class="text-[11px] text-slate-500">100% verified listings &amp; RAJUK/escrow-ready workflow.</p>
+                            <p class="text-xs font-bold text-[#191C1E]">থার্ড-পার্টি অ্যাড-মুক্ত ও ভেরিফায়েড</p>
+                            <p class="text-[11.5px] text-slate-500 mt-0.5">RAJUK/দলিল ভেরিফিকেশন এবং ডেটা প্রাইভেসি সহ শতভাগ নিরাপদ প্ল্যাটফর্ম।</p>
                         </div>
                     </div>
                 </div>
@@ -52,14 +56,14 @@
 
         {{-- Right Registration Card --}}
         <div class="lg:col-span-7" data-motion-hero>
-            <div class="rounded-2xl border border-slate-200/90 bg-white p-6 sm:p-8 shadow-sm" x-data="{ persona: '{{ old('signup_persona', request('persona', 'buyer')) }}' }">
+            <div class="rounded-2xl border border-slate-200/90 bg-white/95 backdrop-blur-md p-6 sm:p-8 shadow-[0_12px_36px_rgba(25,28,30,0.07)]" x-data="{ persona: '{{ old('signup_persona', request('persona', 'buyer')) }}' }">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
                     <div>
-                        <h2 class="font-display text-xl font-bold text-[#191C1E]">Create your FindMyProperties account</h2>
-                        <p class="text-xs text-slate-500 mt-1">Select your starting persona to configure your workspace.</p>
+                        <h2 class="font-display text-xl font-bold text-[#191C1E]">নতুন অ্যাকাউন্ট তৈরি করুন</h2>
+                        <p class="text-xs text-slate-500 mt-1">আপনার শুরুর ভূমিকা (Persona) নির্বাচন করুন এবং ফর্মটি পূরণ করুন।</p>
                     </div>
                     <a href="{{ route('login') }}" class="text-xs font-semibold text-[#00A859] hover:text-[#006D38] shrink-0">
-                        Already registered? Sign in →
+                        আগেই অ্যাকাউন্ট আছে? লগইন →
                     </a>
                 </div>
 
@@ -76,9 +80,9 @@
                 <form method="POST" action="{{ route('register.store') }}" class="space-y-5">
                     @csrf
 
-                    {{-- Signup Persona Selector --}}
+                    {{-- Signup Persona Selector (3 Columns on Mobile & Desktop) --}}
                     <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-2">Starting Persona</label>
+                        <label class="block text-xs font-semibold text-slate-700 mb-2">আপনি কী হিসেবে শুরু করতে চান? (Starting Persona)</label>
                         <div class="grid grid-cols-3 gap-2 sm:gap-3">
                             <label
                                 @click="persona = 'buyer'"
@@ -117,17 +121,17 @@
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="sm:col-span-2">
-                            <label for="name" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name</label>
+                            <label for="name" class="block text-xs font-semibold text-slate-700 mb-1.5">পূর্ণ নাম (Full Name)</label>
                             <input id="name" name="name" type="text" value="{{ old('name') }}" required placeholder="e.g. Rafiqul Islam" class="w-full h-11 rounded-lg border border-slate-300 bg-white px-3.5 text-sm focus:border-[#00A859] focus:ring-2 focus:ring-[#00A859]/20 focus:outline-none">
                         </div>
 
                         <div>
-                            <label for="email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address</label>
+                            <label for="email" class="block text-xs font-semibold text-slate-700 mb-1.5">ইমেইল (Email Address)</label>
                             <input id="email" name="email" type="email" value="{{ old('email') }}" placeholder="name@example.com" class="w-full h-11 rounded-lg border border-slate-300 bg-white px-3.5 text-sm focus:border-[#00A859] focus:ring-2 focus:ring-[#00A859]/20 focus:outline-none">
                         </div>
 
                         <div>
-                            <label for="phone" class="block text-xs font-semibold text-slate-700 mb-1.5">Phone Number (BD)</label>
+                            <label for="phone" class="block text-xs font-semibold text-slate-700 mb-1.5">মোবাইল নম্বর (Phone BD)</label>
                             <input id="phone" name="phone" type="text" value="{{ old('phone') }}" placeholder="+88017XXXXXXXX" class="w-full h-11 rounded-lg border border-slate-300 bg-white px-3.5 text-sm focus:border-[#00A859] focus:ring-2 focus:ring-[#00A859]/20 focus:outline-none">
                         </div>
                     </div>
@@ -168,18 +172,18 @@
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                            <label for="password" class="block text-xs font-semibold text-slate-700 mb-1.5">Password (min 8 chars)</label>
+                            <label for="password" class="block text-xs font-semibold text-slate-700 mb-1.5">পাসওয়ার্ড (Password — min 8 chars)</label>
                             <input id="password" name="password" type="password" required placeholder="••••••••" class="w-full h-11 rounded-lg border border-slate-300 bg-white px-3.5 text-sm focus:border-[#00A859] focus:ring-2 focus:ring-[#00A859]/20 focus:outline-none">
                         </div>
 
                         <div>
-                            <label for="password_confirmation" class="block text-xs font-semibold text-slate-700 mb-1.5">Confirm Password</label>
+                            <label for="password_confirmation" class="block text-xs font-semibold text-slate-700 mb-1.5">পাসওয়ার্ড নিশ্চিত করুন (Confirm)</label>
                             <input id="password_confirmation" name="password_confirmation" type="password" required placeholder="••••••••" class="w-full h-11 rounded-lg border border-slate-300 bg-white px-3.5 text-sm focus:border-[#00A859] focus:ring-2 focus:ring-[#00A859]/20 focus:outline-none">
                         </div>
                     </div>
 
                     <button type="submit" class="w-full h-11 rounded-lg bg-[#00A859] hover:bg-[#006D38] text-white font-semibold text-sm shadow-xs transition-all active:scale-[0.98] flex items-center justify-center gap-2">
-                        <span>Create Account &amp; Open Workspace</span>
+                        <span>অ্যাকাউন্ট তৈরি করুন (Create Account)</span>
                         <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
                     </button>
                 </form>

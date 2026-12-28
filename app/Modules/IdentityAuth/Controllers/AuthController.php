@@ -59,6 +59,6 @@ class AuthController extends Controller
         $this->authService->logout($request);
 
         return redirect()->route('login')
-            ->with('status', 'You have been signed out safely.');
+            ->with('status', 'আপনি সফলভাবে সাইন আউট (Logout) করেছেন। আবার প্রবেশ করতে আপনার অ্যাকাউন্টে লগইন করুন।');
     }
 }
