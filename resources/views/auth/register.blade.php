@@ -77,38 +77,38 @@
                     {{-- Signup Persona Selector --}}
                     <div>
                         <label class="block text-xs font-semibold text-slate-700 mb-2">Starting Persona</label>
-                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <div class="grid grid-cols-3 gap-2 sm:gap-3">
                             <label
                                 @click="persona = 'buyer'"
                                 :class="persona === 'buyer' ? 'border-[#00A859] bg-emerald-50/60 ring-2 ring-[#00A859]/20' : 'border-slate-200 hover:bg-slate-50'"
-                                class="cursor-pointer rounded-xl border p-3.5 transition-all"
+                                class="cursor-pointer rounded-xl border p-2.5 sm:p-3.5 text-center sm:text-left transition-all"
                             >
                                 <input type="radio" name="signup_persona" value="buyer" x-model="persona" class="sr-only">
-                                <span class="material-symbols-outlined text-[#00A859] text-[22px]">home</span>
-                                <p class="mt-1.5 text-sm font-bold text-[#191C1E]">Buyer</p>
-                                <p class="text-[11px] text-slate-500">Save properties &amp; post requirements</p>
+                                <span class="material-symbols-outlined text-[#00A859] text-[20px] sm:text-[22px]">home</span>
+                                <p class="mt-1 sm:mt-1.5 text-xs sm:text-sm font-bold text-[#191C1E] leading-tight">Buyer</p>
+                                <p class="mt-0.5 text-[10px] sm:text-[11px] text-slate-500 leading-snug hidden sm:block">Save properties &amp; post requirements</p>
                             </label>
 
                             <label
                                 @click="persona = 'seller'"
                                 :class="persona === 'seller' ? 'border-[#00A859] bg-emerald-50/60 ring-2 ring-[#00A859]/20' : 'border-slate-200 hover:bg-slate-50'"
-                                class="cursor-pointer rounded-xl border p-3.5 transition-all"
+                                class="cursor-pointer rounded-xl border p-2.5 sm:p-3.5 text-center sm:text-left transition-all"
                             >
                                 <input type="radio" name="signup_persona" value="seller" x-model="persona" class="sr-only">
-                                <span class="material-symbols-outlined text-[#F2A900] text-[22px]">domain</span>
-                                <p class="mt-1.5 text-sm font-bold text-[#191C1E]">Seller / Developer</p>
-                                <p class="text-[11px] text-slate-500">Creates your CRM organization</p>
+                                <span class="material-symbols-outlined text-[#F2A900] text-[20px] sm:text-[22px]">domain</span>
+                                <p class="mt-1 sm:mt-1.5 text-xs sm:text-sm font-bold text-[#191C1E] leading-tight">Seller</p>
+                                <p class="mt-0.5 text-[10px] sm:text-[11px] text-slate-500 leading-snug hidden sm:block">Creates your CRM organization</p>
                             </label>
 
                             <label
                                 @click="persona = 'agent'"
                                 :class="persona === 'agent' ? 'border-[#00A859] bg-emerald-50/60 ring-2 ring-[#00A859]/20' : 'border-slate-200 hover:bg-slate-50'"
-                                class="cursor-pointer rounded-xl border p-3.5 transition-all"
+                                class="cursor-pointer rounded-xl border p-2.5 sm:p-3.5 text-center sm:text-left transition-all"
                             >
                                 <input type="radio" name="signup_persona" value="agent" x-model="persona" class="sr-only">
-                                <span class="material-symbols-outlined text-[#E01E26] text-[22px]">badge</span>
-                                <p class="mt-1.5 text-sm font-bold text-[#191C1E]">Agent / Broker</p>
-                                <p class="text-[11px] text-slate-500">Client matching &amp; commissions</p>
+                                <span class="material-symbols-outlined text-[#E01E26] text-[20px] sm:text-[22px]">badge</span>
+                                <p class="mt-1 sm:mt-1.5 text-xs sm:text-sm font-bold text-[#191C1E] leading-tight">Agent</p>
+                                <p class="mt-0.5 text-[10px] sm:text-[11px] text-slate-500 leading-snug hidden sm:block">Client matching &amp; commissions</p>
                             </label>
                         </div>
                     </div>
