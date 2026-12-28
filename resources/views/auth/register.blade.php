@@ -9,40 +9,42 @@
 <main class="w-full pt-24 pb-12 px-4 sm:px-6 lg:px-8 min-h-[calc(100vh-5rem)] flex items-center bg-surface">
     <div class="max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center py-6">
         {{-- Left Brand & Trust Column (Matching Login Page) --}}
-        <div class="lg:col-span-5 space-y-6" data-motion-hero>
-            <div class="inline-flex items-center gap-2 bg-white shadow-2xs border border-slate-200/80 px-3.5 py-1.5 rounded-full">
-                <span class="w-2 h-2 rounded-full bg-[#00A859] animate-pulse"></span>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-[#006D38]">Bangladesh Property &amp; CRM Cloud</span>
-            </div>
-
-            <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#191C1E] leading-tight">
-                Start as <span class="text-[#00A859]">Buyer</span>, <span class="text-[#7F5700]">Seller CRM</span>, or <span class="text-[#E01E26]">Agent Network</span>.
-            </h1>
-
-            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Register once and unlock Bangladesh's verified real estate marketplace, multi-tenant Seller CRM with call management, and broker commission ledger.
-            </p>
-
-            <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3">
-                <div class="rounded-xl border border-slate-200/90 bg-white p-3.5 shadow-2xs flex items-start gap-3">
-                    <span class="material-symbols-outlined text-[#00A859] text-[22px] shrink-0">verified_user</span>
-                    <div>
-                        <p class="text-xs font-bold text-[#191C1E]">Multi-Persona Flexibility</p>
-                        <p class="text-[11px] text-slate-500">Switch between Buyer, Seller &amp; Agent anytime without losing data.</p>
-                    </div>
+        <div class="lg:col-span-5" data-motion-hero>
+            <div class="rounded-2xl border border-slate-200/90 bg-white p-6 sm:p-8 shadow-[0_8px_30px_rgba(25,28,30,0.06)] space-y-6">
+                <div class="inline-flex items-center gap-2 bg-emerald-50/70 border border-emerald-200/80 px-3.5 py-1.5 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-[#00A859] animate-pulse"></span>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-[#006D38]">Bangladesh Property &amp; CRM Cloud</span>
                 </div>
-                <div class="rounded-xl border border-slate-200/90 bg-white p-3.5 shadow-2xs flex items-start gap-3">
-                    <span class="material-symbols-outlined text-[#F2A900] text-[22px] shrink-0">hub</span>
-                    <div>
-                        <p class="text-xs font-bold text-[#191C1E]">Automated Enquiry → CRM Lead</p>
-                        <p class="text-[11px] text-slate-500">Every property enquiry turns into a trackable CRM lead &amp; call task.</p>
+
+                <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#191C1E] leading-tight">
+                    Start as <span class="text-[#00A859]">Buyer</span>, <span class="text-[#7F5700]">Seller CRM</span>, or <span class="text-[#E01E26]">Agent Network</span>.
+                </h1>
+
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                    Register once and unlock Bangladesh's verified real estate marketplace, multi-tenant Seller CRM with call management, and broker commission ledger.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3 pt-1">
+                    <div class="rounded-xl border border-slate-200/80 bg-[#F8F9FC] p-3.5 flex items-start gap-3">
+                        <span class="material-symbols-outlined text-[#00A859] text-[22px] shrink-0">verified_user</span>
+                        <div>
+                            <p class="text-xs font-bold text-[#191C1E]">Multi-Persona Flexibility</p>
+                            <p class="text-[11px] text-slate-500">Switch between Buyer, Seller &amp; Agent anytime without losing data.</p>
+                        </div>
                     </div>
-                </div>
-                <div class="rounded-xl border border-slate-200/90 bg-white p-3.5 shadow-2xs flex items-start gap-3">
-                    <span class="material-symbols-outlined text-[#E01E26] text-[22px] shrink-0">shield</span>
-                    <div>
-                        <p class="text-xs font-bold text-[#191C1E]">Zero Third-Party Ad Clutter</p>
-                        <p class="text-[11px] text-slate-500">100% verified listings &amp; RAJUK/escrow-ready workflow.</p>
+                    <div class="rounded-xl border border-slate-200/80 bg-[#F8F9FC] p-3.5 flex items-start gap-3">
+                        <span class="material-symbols-outlined text-[#F2A900] text-[22px] shrink-0">hub</span>
+                        <div>
+                            <p class="text-xs font-bold text-[#191C1E]">Automated Enquiry → CRM Lead</p>
+                            <p class="text-[11px] text-slate-500">Every property enquiry turns into a trackable CRM lead &amp; call task.</p>
+                        </div>
+                    </div>
+                    <div class="rounded-xl border border-slate-200/80 bg-[#F8F9FC] p-3.5 flex items-start gap-3">
+                        <span class="material-symbols-outlined text-[#E01E26] text-[22px] shrink-0">shield</span>
+                        <div>
+                            <p class="text-xs font-bold text-[#191C1E]">Zero Third-Party Ad Clutter</p>
+                            <p class="text-[11px] text-slate-500">100% verified listings &amp; RAJUK/escrow-ready workflow.</p>
+                        </div>
                     </div>
                 </div>
             </div>
